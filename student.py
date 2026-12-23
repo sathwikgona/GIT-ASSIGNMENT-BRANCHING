@@ -6,3 +6,4 @@ class Student:
     def display(self):
         print("Student ID:", self.student_id)
         print("Student Name:", self.name)
+print("new student added")
