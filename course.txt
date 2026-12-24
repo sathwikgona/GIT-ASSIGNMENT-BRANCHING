@@ -1,0 +1,10 @@
+STUDENT COURSE MANAGEMENT
+
+Available Courses:
+1. Python
+2. Java
+3. Data Science
+4. Web Development
+5. Database Management
+
+Students can choose their preferred courses.
